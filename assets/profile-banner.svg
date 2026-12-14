@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Arun Mohan. Marketing Operations and Analytics.</title>
+<desc id="desc">CRM processes, connected systems and useful reporting. Based in Cologne, Germany.</desc>
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#243449" stroke-width="0.6"/></pattern></defs>
+<rect width="1200" height="360" rx="20" fill="#101c2c"/>
+<rect x="735" width="465" height="360" fill="url(#grid)"/>
+<rect x="48" y="46" width="5" height="26" rx="2" fill="#61dbc0"/>
+<text x="69" y="65" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#61dbc0">MARKETING OPERATIONS &amp; ANALYTICS</text>
+<text x="48" y="143" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" letter-spacing="-2" fill="#f3f5f7">Arun Mohan</text>
+<text x="50" y="194" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#d2dce7">CRM processes. Connected systems.</text>
+<text x="50" y="227" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#d2dce7">Reporting that helps teams act.</text>
+<text x="50" y="306" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#9cafc4">COLOGNE, GERMANY</text>
+<g fill="none" stroke="#61dbc0" stroke-width="2"><path d="M800 112h91v74h73"/><path d="M800 258h91v-72"/><path d="M1040 186h58"/></g>
+<rect x="754" y="88" width="92" height="49" rx="10" fill="#1c3045" stroke="#456177"/>
+<rect x="754" y="233" width="92" height="49" rx="10" fill="#1c3045" stroke="#456177"/>
+<rect x="953" y="150" width="117" height="72" rx="13" fill="#153c3c" stroke="#61dbc0"/>
+<circle cx="1105" cy="186" r="8" fill="#61dbc0"/>
+<text x="800" y="118" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#d2dce7">Signals</text>
+<text x="800" y="263" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#d2dce7">Data</text>
+<text x="1012" y="183" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#f3f5f7">Useful</text>
+<text x="1012" y="205" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#f3f5f7">actions</text>
+</svg>
