@@ -6,7 +6,7 @@
   <a href="#selected-work"><strong>Explore my work ↓</strong></a>
 </p>
 
-### Hello, there!
+### $\color{red}{\Hello There!{Red Heading 1}}$
 I work where marketing, sales and systems meet. My experience spans more than seven years across software, technology and digital marketing, including Marketing Operations at Kubermatic and Marketing Analytics at Market Logic Software.
 
 I turn operational problems into CRM processes, integrations and reporting that people can use. This GitHub brings together implementation examples and case studies explaining the decisions behind that work.
