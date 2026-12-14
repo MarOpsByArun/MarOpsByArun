@@ -13,7 +13,7 @@ I turn operational problems into CRM processes, integrations and reporting that 
 
 ### Selected work
 
-<img src="assets/heading-underline.svg" width="160" height="16" alt="" />
+<img src="assets/heading-underline.svg" width="160" height="3" alt="" />
 
 <table>
 <tr>
@@ -22,8 +22,6 @@ I turn operational problems into CRM processes, integrations and reporting that 
 **01 / SYSTEM INTEGRATION**
 
 #### Event registration workflow
-
-<img src="assets/heading-underline.svg" width="160" height="16" alt="" />
 
 A Make blueprint connecting Pretix registration data with Let’s Get Digital. Covers webhook intake, order retrieval, attendee processing, field mapping and handling individual request failures.
 
@@ -37,8 +35,6 @@ A Make blueprint connecting Pretix registration data with Let’s Get Digital. C
 **02 / DEMAND GENERATION & ANALYTICS**
 
 #### ABM campaign case study
-
-<img src="assets/heading-underline.svg" width="160" height="16" alt="" />
 
 How reporting informed revised account targeting, audience segmentation and personalised content using Demandbase and HubSpot.
 
@@ -54,7 +50,7 @@ Approximately **€500,000 combined total contract value** across the two won de
 
 ### What I work on
 
-<img src="assets/heading-underline.svg" width="160" height="16" alt="" />
+<img src="assets/heading-underline.svg" width="160" height="3" alt="" />
 
 | Area | Practical focus |
 | :--- | :--- |
@@ -67,7 +63,7 @@ Approximately **€500,000 combined total contract value** across the two won de
 
 ### Tools in my work
 
-<img src="assets/heading-underline.svg" width="160" height="16" alt="" />
+<img src="assets/heading-underline.svg" width="160" height="3" alt="" />
 
 **CRM & automation**  
 HubSpot · Make · Clay · Demandbase
@@ -80,7 +76,7 @@ APIs · Webhooks · JavaScript · HTML/CSS
 
 ### How I approach a project
 
-<img src="assets/heading-underline.svg" width="160" height="16" alt="" />
+<img src="assets/heading-underline.svg" width="160" height="3" alt="" />
 
 Understand the business problem and who owns the process. Define the data and decision rules. Build and test the workflow, including exceptions. Document what changed and measure whether it helped.
 
@@ -88,13 +84,13 @@ My repositories distinguish working implementations from reconstructed case stud
 
 ### Currently developing
 
-<img src="assets/heading-underline.svg" width="160" height="16" alt="" />
+<img src="assets/heading-underline.svg" width="160" height="3" alt="" />
 
 I am strengthening my Python skills and exploring more reliable AI workflows, with particular interest in validation, monitoring and keeping people in control of important decisions.
 
 ### Opportunities
 
-<img src="assets/heading-underline.svg" width="160" height="16" alt="" />
+<img src="assets/heading-underline.svg" width="160" height="3" alt="" />
 
 I am interested in **Marketing Operations, CRM, Marketing Automation and Marketing Analytics** roles.
 
