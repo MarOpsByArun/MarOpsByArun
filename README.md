@@ -11,9 +11,7 @@ I work where marketing, sales and systems meet. My experience spans more than se
 
 I turn operational problems into CRM processes, integrations and reporting that people can use. This GitHub brings together implementation examples and case studies explaining the decisions behind that work.
 
-### Selected work
-
-<img src="assets/heading-underline.svg" width="160" height="3" alt="" />
+<h3 id="selected-work"><img src="assets/heading-selected-work.svg" width="180" height="31" alt="Selected work" /></h3>
 
 <table>
 <tr>
@@ -48,9 +46,7 @@ Approximately **€500,000 combined total contract value** across the two won de
 </tr>
 </table>
 
-### What I work on
-
-<img src="assets/heading-underline.svg" width="160" height="3" alt="" />
+<h3 id="what-i-work-on"><img src="assets/heading-what-i-work-on.svg" width="180" height="31" alt="What I work on" /></h3>
 
 | Area | Practical focus |
 | :--- | :--- |
@@ -61,9 +57,7 @@ Approximately **€500,000 combined total contract value** across the two won de
 | **AI workflows** | LLM assisted competitor feedback summaries with source links, tested before rollout to Sales |
 | **Data quality & privacy** | Enrichment, duplicate review, communication preferences and retention processes |
 
-### Tools in my work
-
-<img src="assets/heading-underline.svg" width="160" height="3" alt="" />
+<h3 id="tools-in-my-work"><img src="assets/heading-tools-in-my-work.svg" width="184" height="31" alt="Tools in my work" /></h3>
 
 **CRM & automation**  
 HubSpot · Make · Clay · Demandbase
@@ -74,23 +68,17 @@ GA4 · Google Tag Manager · Power BI · Looker Studio · SQL
 **Implementation**  
 APIs · Webhooks · JavaScript · HTML/CSS
 
-### How I approach a project
-
-<img src="assets/heading-underline.svg" width="160" height="3" alt="" />
+<h3 id="how-i-approach-a-project"><img src="assets/heading-how-i-approach-a-project.svg" width="276" height="31" alt="How I approach a project" /></h3>
 
 Understand the business problem and who owns the process. Define the data and decision rules. Build and test the workflow, including exceptions. Document what changed and measure whether it helped.
 
 My repositories distinguish working implementations from reconstructed case studies. Each project explains its scope and limitations.
 
-### Currently developing
-
-<img src="assets/heading-underline.svg" width="160" height="3" alt="" />
+<h3 id="currently-developing"><img src="assets/heading-currently-developing.svg" width="230" height="31" alt="Currently developing" /></h3>
 
 I am strengthening my Python skills and exploring more reliable AI workflows, with particular interest in validation, monitoring and keeping people in control of important decisions.
 
-### Opportunities
-
-<img src="assets/heading-underline.svg" width="160" height="3" alt="" />
+<h3 id="opportunities"><img src="assets/heading-opportunities.svg" width="180" height="31" alt="Opportunities" /></h3>
 
 I am interested in **Marketing Operations, CRM, Marketing Automation and Marketing Analytics** roles.
 
