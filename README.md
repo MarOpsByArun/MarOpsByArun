@@ -1,4 +1,4 @@
-![Arun Mohan. Marketing Operations and Analytics. CRM processes, connected systems and useful reporting.](assets/profile-banner-amber-teal.svg)
+![Arun Mohan. Marketing Operations and Analytics. CRM processes, connected systems and useful reporting.](assets/profile-banner-arrival-pulse.svg)
 
 <p>
   <a href="https://www.linkedin.com/in/arun-mohan-das/"><strong>LinkedIn ↗</strong></a>
