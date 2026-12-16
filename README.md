@@ -16,7 +16,7 @@ I turn operational problems into CRM processes, integrations and reporting that 
 <tr>
 <td width="50%" valign="top">
 
-**01 / SYSTEM INTEGRATION**
+**01 / SYSTEM INTEGRATION + AUTOMATION**
 
 #### Event registration workflow
 
