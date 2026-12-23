@@ -85,6 +85,10 @@ I am strengthening my Python skills and exploring more reliable AI workflows, wi
 
 <h2 id="opportunities"><img src="assets/section-contact-accessible.svg" width="180" height="36" alt="Let’s connect" /></h2>
 
-I am interested in **Marketing Operations, CRM, Marketing Automation and Marketing Analytics** roles.
+Hiring for Marketing Operations, CRM, Automation or Analytics? I would welcome a conversation about your team’s needs.
 
-[**Contact me on LinkedIn →**](https://www.linkedin.com/in/arun-mohan-das/)
+Based in Cologne. Open to remote roles from Germany and opportunities in Cologne, Bonn and Düsseldorf.
+
+<a href="https://www.linkedin.com/in/arun-mohan-das/"><img src="assets/action-connect-linkedin.svg" width="228" height="44" alt="Connect on LinkedIn" /></a>
+
+Prefer email? [Email me](mailto:arun.mohan@mail.de).
