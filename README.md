@@ -91,4 +91,4 @@ Based in Cologne. Open to remote roles from Germany and opportunities in Cologne
 
 <a href="https://www.linkedin.com/in/arun-mohan-das/"><img src="assets/action-connect-linkedin.svg" width="228" height="44" alt="Connect on LinkedIn" /></a>
 
-Prefer email? [Email me](mailto:arun.mohan@mail.de).
+Prefer email? [Email me](mailto:githubenquiries.spotted272@passinbox.com).
