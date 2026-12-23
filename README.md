@@ -9,33 +9,49 @@ More than seven years of experience across software, technology and digital mark
 
 <h2 id="selected-work"><img src="assets/section-work-accessible.svg" width="175" height="36" alt="Selected work" /></h2>
 
+<table>
+<tr>
+<td>
+
+<img src="assets/project-abm-card-v1.svg" width="760" alt="Campaign progression: 20 relevant engaged accounts, 7 SQLs, 3 opportunities and 2 won deals." />
+
 ### Rebuilding account targeting
 
 **Demand generation · Campaign case study**
 
-My reporting highlighted the need to refresh account targeting and explore new verticals. I prepared Demandbase audiences with Sales, personalised website content and built HubSpot dashboards to track progression.
+I turned reporting insights into refreshed Demandbase audiences, personalised website content and HubSpot reporting to support new customer acquisition.
 
-> **2 won deals · Approximately €500,000 combined total contract value**
->
-> 20 relevant engaged accounts → 7 SQLs → 3 opportunities → 2 wins, over approximately four and a half months.
+**Evidence:** Two won deals with approximately **€500,000 combined total contract value**, over approximately four and a half months.
 
-I owned segmentation, targeting exclusions, Google Ads keyword lists, website personalisation and reporting. Sales and BDR colleagues owned qualification conversations and commercial progression.
+I owned segmentation, exclusions, keyword lists, website personalisation and reporting. Sales and BDR colleagues owned qualification conversations and commercial progression.
 
 <a href="https://github.com/MarOpsByArun/abm-demand-generation-case-study"><img src="assets/action-case-study.svg" width="248" height="44" alt="Read the ABM case study" /></a>
 
+</td>
+</tr>
+</table>
+
 <br />
 
----
+<table>
+<tr>
+<td>
 
-### Connecting event registrations to an attendee app
+<img src="assets/project-event-card-v1.svg" width="760" alt="Pretix registration data flows through Make to Let’s Get Digital. Make retrieves orders, maps fields and sends attendee profiles." />
+
+### Connecting registrations to an attendee app
 
 **System integration · Make blueprint**
 
-I built a Make workflow connecting Pretix registrations with Let’s Get Digital. It retrieves order details, processes individual attendees and maps registration answers to event profiles.
+I built a Make workflow that retrieves Pretix orders, processes individual attendees and maps registration answers to Let’s Get Digital profiles.
 
-I handled webhook intake, API requests, field mapping and individual request failures so the remaining attendees can continue through the workflow. The repository includes the blueprint, process diagram and ticket role mappings.
+**Inside the repository:** The automation blueprint, process diagram and ticket role mappings. I handled webhooks, API requests, field mapping and individual request failures so the remaining attendees could continue.
 
 <a href="https://github.com/MarOpsByArun/event-registration-workflow-make"><img src="assets/action-workflow.svg" width="224" height="44" alt="Explore the event registration workflow" /></a>
+
+</td>
+</tr>
+</table>
 
 <br />
 
