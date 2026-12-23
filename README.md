@@ -2,7 +2,7 @@
 
 ## I build HubSpot workflows, connect marketing systems and turn funnel data into decisions.
 
-I bring more than seven years of experience across software, technology and digital marketing, including Marketing Operations at Kubermatic and Marketing Analytics at Market Logic Software.
+I bring more than seven years of experience across software, technology and digital marketing, including roles in Marketing Operations and Marketing Analytics.
 
 **Cologne, Germany · Open to remote roles from Germany and opportunities in Cologne, Bonn and Düsseldorf**
 
@@ -10,7 +10,7 @@ I bring more than seven years of experience across software, technology and digi
 
 <h2 id="selected-work"><img src="assets/section-work-accessible.svg" width="175" height="36" alt="Selected work" /></h2>
 
-### Rebuilding account targeting at Market Logic
+### Rebuilding account targeting
 
 **Demand generation · Campaign case study**
 
