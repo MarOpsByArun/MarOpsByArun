@@ -26,6 +26,8 @@ I designed a custom object and workflow approach to record individual lifecycle 
 
 <a href="https://github.com/MarOpsByArun/hubspot-lifecycle-stage-automation"><img src="assets/action-hubspot-project.svg" width="262" height="44" alt="Explore the HubSpot lifecycle project" /></a>
 
+[Watch the animated lifecycle walkthrough →](https://github.com/MarOpsByArun/hubspot-lifecycle-stage-automation#animated-lifecycle-walkthrough)
+
 </td>
 </tr>
 </table>
