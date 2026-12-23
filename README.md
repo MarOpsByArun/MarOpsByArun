@@ -2,8 +2,7 @@
 
 ## I build HubSpot workflows, connect marketing systems and turn funnel data into decisions.
 
-I bring more than seven years of experience across software, technology and digital marketing, including roles in Marketing Operations and Marketing Analytics.
-
+More than seven years of experience across software, technology and digital marketing, specialising in Marketing Operations and Marketing Analytics.
 **Cologne, Germany · Open to remote roles from Germany and opportunities in Cologne, Bonn and Düsseldorf**
 
 [**Explore my work ↓**](#selected-work) &nbsp; · &nbsp; [Capabilities & tools](#capabilities-and-tools) &nbsp; · &nbsp; [Connect on LinkedIn ↗](https://www.linkedin.com/in/arun-mohan-das/)
