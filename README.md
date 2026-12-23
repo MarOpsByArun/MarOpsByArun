@@ -3,11 +3,34 @@
 ## I build HubSpot workflows, connect marketing systems and turn funnel data into decisions.
 
 More than seven years of experience across software, technology and digital marketing, specialising in Marketing Operations and Marketing Analytics.
+
 **Cologne, Germany · Open to remote roles from Germany and opportunities in Cologne, Bonn and Düsseldorf**
 
 [**Explore my work ↓**](#selected-work) &nbsp; · &nbsp; [Capabilities & tools](#capabilities-and-tools) &nbsp; · &nbsp; [Connect on LinkedIn ↗](https://www.linkedin.com/in/arun-mohan-das/)
 
 <h2 id="selected-work"><img src="assets/section-work-accessible.svg" width="175" height="36" alt="Selected work" /></h2>
+
+<table>
+<tr>
+<td>
+
+<img src="assets/project-hubspot-card-v1.svg" width="760" alt="HubSpot contact and deal changes trigger workflows and JavaScript actions that create and close lifecycle stage history records." />
+
+### Tracking lifecycle history in HubSpot
+
+**CRM automation · Implementation with code**
+
+I designed a custom object and workflow approach to record individual lifecycle stage visits, including entry and exit dates, so funnel reporting can account for recycled contacts and repeat journeys.
+
+**Inside the repository:** JavaScript actions, the data model, workflow diagrams and a troubleshooting log. I document the limits of catch-up handling and distinguish backfilled timestamps from measured stage history.
+
+<a href="https://github.com/MarOpsByArun/hubspot-lifecycle-stage-automation"><img src="assets/action-hubspot-project.svg" width="262" height="44" alt="Explore the HubSpot lifecycle project" /></a>
+
+</td>
+</tr>
+</table>
+
+<br />
 
 <table>
 <tr>
@@ -55,6 +78,9 @@ I built a Make workflow that retrieves Pretix orders, processes individual atten
 
 <br />
 
+**More projects:** [Explore my AI feedback workflow →](https://github.com/MarOpsByArun/llm-summary-reddit-product-feedback)  
+*Project overview · How I connected Reddit feedback, LLM summaries and weekly Slack updates, with links to the original discussions.*
+
 <h2 id="capabilities-and-tools"><img src="assets/section-capabilities-accessible.svg" width="240" height="36" alt="Capabilities and tools" /></h2>
 
 | My work | Tools and methods |
@@ -86,8 +112,6 @@ I am strengthening my Python skills and exploring more reliable AI workflows, wi
 <h2 id="opportunities"><img src="assets/section-contact-accessible.svg" width="180" height="36" alt="Let’s connect" /></h2>
 
 Hiring for Marketing Operations, CRM, Automation or Analytics? I would welcome a conversation about your team’s needs.
-
-Based in Cologne. Open to remote roles from Germany and opportunities in Cologne, Bonn and Düsseldorf.
 
 <a href="https://www.linkedin.com/in/arun-mohan-das/"><img src="assets/action-connect-linkedin.svg" width="228" height="44" alt="Connect on LinkedIn" /></a>
 
