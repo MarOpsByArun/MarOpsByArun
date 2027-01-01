@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T08:24:35.210Z",
-  "cologne_time": "01 Jan 2027, 09:24 CET",
+  "generated_at": "2027-01-01T16:07:30.272Z",
+  "cologne_time": "01 Jan 2027, 17:07 CET",
   "timezone": "Europe/Berlin",
-  "weather": "Overcast",
-  "temperature_c": 4.7,
-  "weather_sample_at": "2027-01-01T08:15:00.000Z",
+  "weather": "Rain",
+  "temperature_c": 3.5,
+  "weather_sample_at": "2027-01-01T16:00:00.000Z",
   "refresh_target_minutes": 15,
   "warning": "Generated snapshot; scheduling and image caching can delay updates."
 }
