@@ -1,5 +1,9 @@
 ![Arun Mohan. Marketing Operations and Analytics. CRM processes, connected systems and useful reporting.](assets/profile-banner-output-pulse.svg)
 
+[![Enter my pixel-art room: a Cologne Cathedral window, desk, gaming chair, calendar, GitHub monitor, MacBook and iPod-style player.](https://raw.githubusercontent.com/MarOpsByArun/hubspot-lifecycle-stage-automation/main/room/preview.png)](https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/)
+
+[**Enter my room →**](https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/) · Open for live Cologne time, weather and clickable desk links.
+
 ## I build HubSpot workflows, connect marketing systems and turn funnel data into decisions.
 
 More than seven years of experience across software, technology and digital marketing, specialising in Marketing Operations and Marketing Analytics.
