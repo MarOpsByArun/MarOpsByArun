@@ -1,8 +1,10 @@
 ![Arun Mohan. Marketing Operations and Analytics. CRM processes, connected systems and useful reporting.](assets/profile-banner-output-pulse.svg)
 
-[![Enter my pixel-art room: a Cologne Cathedral window, desk, gaming chair, calendar, GitHub monitor, MacBook and iPod-style player.](https://raw.githubusercontent.com/MarOpsByArun/hubspot-lifecycle-stage-automation/main/room/preview.png)](https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/)
+<!-- COLOGNE_ROOM_START -->
+[![Animated room in Cologne. Snapshot: 01 Jan 2027, 08:39 CET.](https://raw.githubusercontent.com/MarOpsByArun/MarOpsByArun/main/assets/room.gif?v=29979819)](https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/)
 
-[**Enter my room →**](https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/) · Open for live Cologne time, weather and clickable desk links.
+[**Enter my room →**](https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/) · Cologne snapshot: **01 Jan 2027, 08:39 CET**. Refreshes approximately every 15 minutes; open the room for live conditions.
+<!-- COLOGNE_ROOM_END -->
 
 <h2 id="about-me"><img src="assets/section-about-me.svg" width="120" height="36" alt="About Me" /></h2>
 
@@ -124,3 +126,4 @@ Hiring for Marketing Operations, CRM, Automation or Analytics? I would welcome a
 <a href="https://www.linkedin.com/in/arun-mohan-das/"><img src="assets/action-connect-linkedin.svg" width="228" height="44" alt="Connect on LinkedIn" /></a>
 
 Prefer email? [Email me](mailto:githubenquiries.spotted272@passinbox.com).
+
