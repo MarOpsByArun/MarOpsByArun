@@ -25,6 +25,7 @@ async function main(){
  const weather=await getWeather(),now=Date.now(),state=context(now,weather,'live');
  const canvas=createCanvas(800,384),ctx=canvas.getContext('2d');
  const cover=await loadImage(path.join(SOURCE,'sunflower-cover.jpg'));
+ const photo=await loadImage(path.join(SOURCE,'cologne-cathedral.webp'));
  const label=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Berlin',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZoneName:'short'}).format(new Date(now));
  const description=({clear:'Clear',cloudy:'Cloudy',overcast:'Overcast',snow:'Snow',rain:'Rain',fog:'Fog',storm:'Storm',unknown:'Weather unavailable'})[state.weather];
  const weatherLabel=state.live?description+' · '+Math.round(state.temperature)+'°C':'Weather unavailable · estimated daylight';
@@ -34,7 +35,7 @@ async function main(){
  const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-framerate','12','-c:v','mjpeg','-i','-','-filter_complex',filter,'-loop','0',output],{stdio:['pipe','inherit','inherit']});
  let error;ff.stdin.on('error',e=>error=e);const done=once(ff,'close');
  for(let f=0;f<72;f++){
-  render(ctx,f/12,state,cover);
+  render(ctx,f/12,state,cover,photo);
   ctx.fillStyle=state.day?'#eee8d8':'#35464b';ctx.fillRect(0,360,800,24);
   ctx.fillStyle=state.day?'#3e5e5d':'#dce4d1';ctx.font='12px "DejaVu Sans", sans-serif';ctx.textBaseline='middle';ctx.textAlign='left';
   ctx.fillText('Cologne · '+label,12,373);ctx.textAlign='right';ctx.fillText(weatherLabel,788,373);

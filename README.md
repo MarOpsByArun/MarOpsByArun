@@ -1,9 +1,9 @@
 ![Arun Mohan. Marketing Operations and Analytics. CRM processes, connected systems and useful reporting.](assets/profile-banner-output-pulse.svg)
 
 <!-- COLOGNE_ROOM_START -->
-[![Animated room in Cologne. Snapshot: 01 Jan 2027, 08:47 CET.](https://raw.githubusercontent.com/MarOpsByArun/MarOpsByArun/main/assets/room.gif?v=29979827)](https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/)
+[![Animated room in Cologne. Snapshot: 01 Jan 2027, 09:15 CET.](https://raw.githubusercontent.com/MarOpsByArun/MarOpsByArun/main/assets/room.gif?v=29979855)](https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/)
 
-[**Enter my room →**](https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/) · Cologne snapshot: **01 Jan 2027, 08:47 CET**. Refreshes approximately every 15 minutes; open the room for live conditions.
+[**Enter my room →**](https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/) · Cologne snapshot: **01 Jan 2027, 09:15 CET**. Refreshes approximately every 15 minutes; open the room for live conditions.
 <!-- COLOGNE_ROOM_END -->
 
 <h2 id="about-me"><img src="assets/section-about-me.svg" width="120" height="36" alt="About Me" /></h2>
