@@ -4,6 +4,8 @@
 
 [**Enter my room →**](https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/) · Open for live Cologne time, weather and clickable desk links.
 
+<h2 id="about-me"><img src="assets/section-about-me.svg" width="120" height="36" alt="About Me" /></h2>
+
 ## I build HubSpot workflows, connect marketing systems and turn funnel data into decisions.
 
 More than seven years of experience across software, technology and digital marketing, specialising in Marketing Operations and Marketing Analytics.
