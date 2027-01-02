@@ -1,4 +1,4 @@
-![Arun Mohan. Marketing Operations and Analytics. CRM processes, connected systems and useful reporting.](assets/profile-banner-output-pulse.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-output-pulse-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-banner-output-pulse-light.svg"><img src="assets/profile-banner-output-pulse-light.svg" width="100%" alt="Arun Mohan. Marketing Operations and Analytics. CRM processes, connected systems and useful reporting." /></picture>
 
 <!-- COLOGNE_ROOM_START -->
 <a href="https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/"><img src="https://raw.githubusercontent.com/MarOpsByArun/MarOpsByArun/main/assets/room.gif?v=29981036" width="100%" alt="Animated room in Cologne. Snapshot: 02 Jan 2027, 04:56 CET." /></a>
@@ -6,7 +6,7 @@
 [**Enter my room →**](https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/) · Cologne snapshot: **02 Jan 2027, 04:56 CET**. Refreshes approximately every 15 minutes; open the room for live conditions.
 <!-- COLOGNE_ROOM_END -->
 
-<h2 id="about-me"><img src="assets/section-about-me.svg" width="120" height="36" alt="About Me" /></h2>
+<h2 id="about-me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-about-me-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/section-about-me-light.svg"><img src="assets/section-about-me-light.svg" width="120" height="36" alt="About Me" /></picture></h2>
 
 ### I build HubSpot workflows, connect marketing systems and turn funnel data into decisions.
 
@@ -16,13 +16,13 @@ More than seven years of experience across software, technology and digital mark
 
 [**Explore my work ↓**](#selected-work) &nbsp; · &nbsp; [Capabilities & tools](#capabilities-and-tools) &nbsp; · &nbsp; [Connect on LinkedIn ↗](https://www.linkedin.com/in/arun-mohan-das/)
 
-<h2 id="selected-work"><img src="assets/section-work-accessible.svg" width="175" height="36" alt="Selected work" /></h2>
+<h2 id="selected-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-work-accessible-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/section-work-accessible-light.svg"><img src="assets/section-work-accessible-light.svg" width="175" height="36" alt="Selected work" /></picture></h2>
 
 <table>
 <tr>
 <td>
 
-<img src="assets/project-hubspot-card-v1.svg" width="760" alt="HubSpot contact and deal changes trigger workflows and JavaScript actions that create and close lifecycle stage history records." />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hubspot-card-v1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-hubspot-card-v1-light.svg"><img src="assets/project-hubspot-card-v1-light.svg" width="760" alt="HubSpot contact and deal changes trigger workflows and JavaScript actions that create and close lifecycle stage history records." /></picture>
 
 ### Tracking lifecycle history in HubSpot
 
@@ -46,7 +46,7 @@ I designed a custom object and workflow approach to record individual lifecycle 
 <tr>
 <td>
 
-<img src="assets/project-abm-card-v1.svg" width="760" alt="Campaign progression: 20 relevant engaged accounts, 7 SQLs, 3 opportunities and 2 won deals." />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-abm-card-v1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-abm-card-v1-light.svg"><img src="assets/project-abm-card-v1-light.svg" width="760" alt="Campaign progression: 20 relevant engaged accounts, 7 SQLs, 3 opportunities and 2 won deals." /></picture>
 
 ### Rebuilding account targeting
 
@@ -70,7 +70,7 @@ I owned segmentation, exclusions, keyword lists, website personalisation and rep
 <tr>
 <td>
 
-<img src="assets/project-event-card-v1.svg" width="760" alt="Pretix registration data flows through Make to Let’s Get Digital. Make retrieves orders, maps fields and sends attendee profiles." />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-event-card-v1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-event-card-v1-light.svg"><img src="assets/project-event-card-v1-light.svg" width="760" alt="Pretix registration data flows through Make to Let’s Get Digital. Make retrieves orders, maps fields and sends attendee profiles." /></picture>
 
 ### Connecting registrations to an attendee app
 
@@ -91,7 +91,7 @@ I built a Make workflow that retrieves Pretix orders, processes individual atten
 **More projects:** [Explore my AI feedback workflow →](https://github.com/MarOpsByArun/llm-summary-reddit-product-feedback)  
 *Project overview · How I connected Reddit feedback, LLM summaries and weekly Slack updates, with links to the original discussions.*
 
-<h2 id="capabilities-and-tools"><img src="assets/section-capabilities-accessible.svg" width="240" height="36" alt="Capabilities and tools" /></h2>
+<h2 id="capabilities-and-tools"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-capabilities-accessible-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/section-capabilities-accessible-light.svg"><img src="assets/section-capabilities-accessible-light.svg" width="240" height="36" alt="Capabilities and tools" /></picture></h2>
 
 | My work | Tools and methods |
 | :--- | :--- |
@@ -119,7 +119,7 @@ I am strengthening my Python skills and exploring more reliable AI workflows, wi
 
 </details>
 
-<h2 id="opportunities"><img src="assets/section-contact-accessible.svg" width="180" height="36" alt="Let’s connect" /></h2>
+<h2 id="opportunities"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-contact-accessible-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/section-contact-accessible-light.svg"><img src="assets/section-contact-accessible-light.svg" width="180" height="36" alt="Let’s connect" /></picture></h2>
 
 Hiring for Marketing Operations, CRM, Automation or Analytics? I would welcome a conversation about your team’s needs.
 
