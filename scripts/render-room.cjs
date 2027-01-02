@@ -12,7 +12,7 @@ const START='<!-- COLOGNE_ROOM_START -->',END='<!-- COLOGNE_ROOM_END -->';
 function makeBlock(stamp,label){
  const image='https://raw.githubusercontent.com/MarOpsByArun/MarOpsByArun/main/assets/room.gif?v='+stamp;
  const live='https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/';
- return START+'\n[![Animated room in Cologne. Snapshot: '+label+'.]('+image+')]('+live+')\n\n[**Enter my room →**]('+live+') · Cologne snapshot: **'+label+'**. Refreshes approximately every 15 minutes; open the room for live conditions.\n'+END;
+ return START+'\n<a href="'+live+'"><img src="'+image+'" width="100%" alt="Animated room in Cologne. Snapshot: '+label+'." /></a>\n\n[**Enter my room →**]('+live+') · Cologne snapshot: **'+label+'**. Refreshes approximately every 15 minutes; open the room for live conditions.\n'+END;
 }
 async function getWeather(){
  for(let i=0;i<2;i++){
