@@ -1,9 +1,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-output-pulse-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-banner-output-pulse-light.svg"><img src="assets/profile-banner-output-pulse-light.svg" width="100%" alt="Arun Mohan. Marketing Operations and Analytics. CRM processes, connected systems and useful reporting." /></picture>
 
 <!-- COLOGNE_ROOM_START -->
-<a href="https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/"><img src="https://raw.githubusercontent.com/MarOpsByArun/MarOpsByArun/main/assets/room.gif?v=29981036" width="100%" alt="Animated room in Cologne. Snapshot: 02 Jan 2027, 04:56 CET." /></a>
+<a href="https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/"><img src="https://raw.githubusercontent.com/MarOpsByArun/MarOpsByArun/main/assets/room.gif?v=29981378" width="100%" alt="Animated room in Cologne. Snapshot: 02 Jan 2027, 10:38 CET." /></a>
 
-[**Enter my room →**](https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/) · Cologne snapshot: **02 Jan 2027, 04:56 CET**. Refreshes approximately every 15 minutes; open the room for live conditions.
+[**Enter my room →**](https://maropsbyarun.github.io/hubspot-lifecycle-stage-automation/room/) · Cologne snapshot: **02 Jan 2027, 10:38 CET**. Refreshes approximately every 15 minutes; open the room for live conditions.
 <!-- COLOGNE_ROOM_END -->
 
 <h2 id="about-me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-about-me-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/section-about-me-light.svg"><img src="assets/section-about-me-light.svg" width="120" height="36" alt="About Me" /></picture></h2>
